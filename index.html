@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WonderScape</title>
+
+    <!-- Bootstrap -->
+
+    <!-- CSS -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Js -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <!-- Favicon -->
+     <link rel="icon" type="image/png" href="https://tse3.mm.bing.net/th/id/OIP.tMBmzuftKiLRWIqT-zfiiQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+
+    <!-- Google fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <!-- font family -->
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: "Playfair Display", serif;
+        }
+    </style>
+
+    <!-- fontawesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+   <!-- Navbar Starts -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow py-2">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-semibold fs-2 p-2 m-2 ms-0" href="#">
+                <img width="45px" height="45px" src="https://wallpapers.com/images/hd/transparent-globe-icon-png-skt-vu98pyk0zczohxtt.png">
+                WonderQuest
+            </a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item mx-2">
+                        <a class="nav-link active fw-bold fs-5 text-warning" href="#home">Home</a></li>
+
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-white fw-bold fs-5" href="#about">About</a></li>
+
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-white fw-bold fs-5" href="#wonders">Wonders</a></li>
+
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-white fw-bold fs-5" href="#gallery">Gallery</a></li>
+
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-white fw-bold fs-5" href="#faq">FAQ</a></li>
+
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-white fw-bold fs-5" href="#contact">Contact</a></li>
+
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a href="#wonders" class="btn btn-warning fw-bold fs-5 text-primary btn-outline-light">
+                            Explore
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <div id="carouselExampleCaptions" class="carousel slide carousel-fade"
+    data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+            <img src="https://wallpaperaccess.com/full/1894584.jpg" class="d-block w-100 h-screen" alt="Taj Mahal" style= "object-fit:cover;">
+
+             <!-- Dark Overlay -->
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50 "></div>
+            <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+                <h6 class="display-4 fw-bold  text-white">Discover the Seven Wonders</h6>
+                <p class="lead text-white w-75 mx-auto"> Explore breathtaking monuments that tell the stories of history,
+                culture, and architectural brilliance.</p>
+                <a href="#wonders" class="btn btn-warning btn-lg p-4 py-2 fw-semibold align-self-center">Explore Now</a>
+            </div>
+            </div>
+
+            <div class="carousel-item">
+            <img src="https://img.uhdpaper.com/wallpaper/great-wall-of-china-sunrise-scenery-digital-art-157@3@a" class="d-block w-100 h-screen" alt="Great Wall" style= " object-fit:cover;">
+
+             <!-- Dark Overlay -->
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50 "></div>
+            <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+                <h6 class="display-4 fw-bold  text-white">History Carved in Stone</h6>
+                <p class="lead text-white w-75 mx-auto">Walk along one of the greatest architectural achievements in human history.</p>
+                <a href="#wonders" class="btn btn-warning btn-lg p-4 py-2 fw-semibold align-self-center">Explore Now</a>
+            </div>
+            </div>
+
+            <div class="carousel-item">
+            <img src="https://wallpapercave.com/wp/wp2301766.jpg" class="d-block w-100 h-screen" alt="Maachu pichuu" style= "object-fit:cover;">
+
+             <!-- Dark Overlay -->
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50 "></div>
+            <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+                <h6 class="display-4 fw-bold  text-white">Explore. Learn. Be Inspired.</h6>
+                <p class="lead text-white w-75 mx-auto">Discover breathtaking destinations that continue to inspire millions of visitors every year.</p>
+                <a href="#wonders" class="btn btn-warning btn-lg p-4 py-2 fw-semibold align-self-center">Explore Now</a>
+            </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- About -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="card shadow-lg border-1 border-primary rounded-3 p-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                
+                    <h2 class="display-7 fw-bold mb-4">About the Seven Wonders</h2>
+                    <p class="fs-6 text-muted">The Seven Wonders of the World are extraordinary landmarks celebrated for
+                       their historical, cultural, and architectural significance. These iconic
+                       monuments represent the creativity of ancient civilizations and continue to
+                       inspire millions of travelers every year.</p>
+
+                       <div class="mt-3">
+
+                            <p>
+                                <i class="fa-solid fa-circle-check text-success me-1" style="color: rgb(18, 19, 19);"></i>
+                                UNESCO World Heritage Sites
+                            </p>
+
+                            <p>
+                                <i class="fa-solid fa-circle-check text-success me-1" style="color: rgb(18, 19, 19);"></i>
+                                Rich Cultural History
+                            </p>
+
+                            <p>
+                                <i class="fa-solid fa-circle-check text-success me-1" style="color: rgb(18, 19, 19);"></i>
+                                Architectural Masterpieces
+                            </p>
+
+                            <p>
+                                <i class="fa-solid fa-circle-check text-success me-1" style="color: rgb(18, 19, 19);"></i>
+                                Millions of Visitors Every Year
+                            </p>
+
+                        </div>
+
+                        <a href="#wonders" class="btn btn-primary text-light mt-3">
+                            <i class="fa-solid fa-compass" style="color: rgb(255, 255, 255);"></i>
+                        Explore Wonders
+                        </a>
+                    
+                </div>
+
+                <div class="col-lg-6">
+                    <img src="https://www.mapsofworld.com/images/seven-wonders.jpg"  class="img-fluid rounded shadow" alt="world wonders">
+
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pb-5 bg-light">
+
+    <div class="container">
+        <div class="row text-center g-4">
+            <div class="col-md-3">
+
+                <div class="card border-0 shadow h-100">
+
+                    <div class="card-body">
+
+                        <i class="fa-solid fa-globe display-6 text-primary mt-4" style="color: rgb(29, 126, 202);"></i>
+
+                        <h2 class="fw-bold mt-3 fs-4">7</h2>
+
+                        <p class="text-muted">World Wonders</p>
+
+                    </div>
+                
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="card border-0 shadow h-100">
+
+                    <div class="card-body">
+
+                        <i class="fa-solid fa-flag display-6 text-success mt-4" style="color: rgb(29, 126, 202);"></i>
+
+                        <h2 class="fw-bold mt-3 fs-4">7</h2>
+
+                        <p class="text-muted">Countries</p>
+
+                    </div>
+                
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="card border-0 shadow h-100">
+
+                    <div class="card-body">
+
+                        <i class="fa-solid fa-landmark display-6 text-warning mt-4" style="color: rgb(29, 126, 202);"></i>
+
+                        <h2 class="fw-bold fs-5 mt-3">UNESCO</h2>
+
+                        <p class="text-muted">World Heritage</p>
+
+                    </div>
+                
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="card border-0 shadow h-100">
+
+                    <div class="card-body">
+
+                        <i class="fa-solid fa-people-group display-6 text-danger mt-4" style="color: rgb(29, 126, 202);"></i>
+
+                        <h2 class="fw-bold mt-3 fs-5">Millions</h2>
+
+                        <p class="text-muted">Visitors</p>
+
+                    </div>
+                
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    </section>
+
+    <!-- cards -->
+    <section id="wonders" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Explore the Seven Wonders</h2>
+
+                <p class="lead text-muted">Discover history, culture, and architectural masterpieces from around the world</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-3 border-warning rounded-4 h-100 shadow-sm">
+                        <img src="https://img.freepik.com/premium-photo/photo-taj-mahal_931878-52560.jpg" class="card-img-top" alt="taj mahal" style="height:300px; object-fit:cover;">
+
+                        <div class="card-body">
+                            <h4 class="title fw-bold">Taj Mahal</h4>
+                            <h6 class="text-primary">India</h6>
+                             <p class="card-text text-muted">
+                                The Taj Mahal is a white marble mausoleum built by Emperor Shah Jahan as a symbol of eternal love.
+                            </p>
+                            <button type="button" class="btn btn-primary w-100 mt-4" data-bs-toggle="modal"
+                            data-bs-target="#tajModal">Learn More</button>
+
+                            <div class="modal fade" id="tajModal" tabindex="-1">
+
+                                <div class="modal-dialog modal-lg modal-dialog-centered">
+
+                                    <div class="modal-content rounded-4">
+
+                                        <div class="modal-header bg-primary text-white">
+
+                                            <h3 class="modal-title fw-bold">
+                                                Taj Mahal
+                                            </h3>
+
+                                            <button
+                                                class="btn-close"
+                                                data-bs-dismiss="modal">
+                                            </button>
+
+                                        </div>
+
+                                        <div class="modal-body">
+
+                                            <img src="https://wallpapercave.com/wp/wp2037802.jpg"
+                                                class="img-fluid rounded mb-3">
+
+                                            <h5>📍 Location</h5>
+
+                                            <p>Agra, Uttar Pradesh, India</p>
+
+                                            <h5>📅 Completed</h5>
+
+                                            <p>1653</p>
+
+                                            <h5>📖 About</h5>
+
+                                            <p>
+                                                The Taj Mahal was built by Mughal Emperor Shah Jahan
+                                                in memory of his beloved wife Mumtaz Mahal.
+                                                It is one of the finest examples of Mughal architecture
+                                                and is recognized as a UNESCO World Heritage Site.
+                                            </p>
+
+                                            <h5>⭐ Interesting Fact</h5>
+
+                                            <p>
+                                                The Taj Mahal changes its color throughout the day depending on the sunlight.
+                                            </p>
+
+                                        </div>
+
+                                        <div class="modal-footer justify-content-center">
+
+                                            <button
+                                                class="btn btn-danger px-4"
+                                                data-bs-dismiss="modal">
+
+                                                Close
+
+                                            </button>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-3 border-warning rounded-4 h-100 shadow-sm">
+                        <img src="https://images7.alphacoders.com/898/898714.jpg" class="card-img-top" alt="taj mahal" style="height:300px; object-fit:cover;">
+
+                        <div class="card-body">
+                            <h4 class="title fw-bold">Great Wall of China</h4>
+                            <h6 class="text-primary">China</h6>
+                             <p class="card-text text-muted">
+                                Stretching over 21,000 kilometers, the Great Wall of China is one of the world's most remarkable engineering achievements.
+                            </p>
+                            <button type="button" class="btn btn-primary w-100 mt-0" data-bs-toggle="modal"
+                            data-bs-target="#wallModal">Learn More</button>
+
+                            <div class="modal fade" id="wallModal" tabindex="-1">
+
+                                <div class="modal-dialog modal-lg modal-dialog-centered">
+
+                                    <div class="modal-content rounded-4">
+
+                                        <div class="modal-header bg-primary text-white">
+
+                                            <h3 class="modal-title fw-bold">
+                                                Great Wall of China
+                                            </h3>
+
+                                            <button
+                                                class="btn-close"
+                                                data-bs-dismiss="modal">
+                                            </button>
+
+                                        </div>
+
+                                        <div class="modal-body">
+
+                                            <img src="https://images8.alphacoders.com/357/357222.jpg"
+                                                class="img-fluid rounded mb-3">
+
+                                            <h5>📍 Location</h5>
+
+                                            <p>China</p>
+
+                                            <h5>📅 Completed</h5>
+
+                                            <p>7th Century BC-17th Century AD</p>
+
+                                            <h5>📖 About</h5>
+
+                                            <p>
+                                               The Great Wall of China stretches over 21,000 km and was built to protect Chinese kingdoms from invasions.
+                                            </p>
+
+                                            <h5>⭐ Interesting Fact</h5>
+
+                                            <p>
+                                                It is the longest man-made structure in the world.
+                                            </p>
+
+                                        </div>
+
+                                        <div class="modal-footer justify-content-center">
+
+                                            <button
+                                                class="btn btn-danger px-4"
+                                                data-bs-dismiss="modal">
+
+                                                Close
+
+                                            </button>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                            
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-3 border-warning rounded-4 h-100 shadow-sm">
+                        <img src="https://wallpaperaccess.com/full/1916640.jpg" class="card-img-top" alt="taj mahal" style="height:300px; object-fit:cover;">
+
+                        <div class="card-body">
+                            <h4 class="title fw-bold">Petra</h4>
+                            <h6 class="text-primary">Jordan</h6>
+                             <p class="card-text text-muted">
+                                Petra is an ancient city carved into pink sandstone cliffs and is known as the Rose City.
+                            </p>
+                            <button type="button" class="btn btn-primary w-100 mt-4" data-bs-toggle="modal"
+                            data-bs-target="#petraModal">Learn More</button>
+
+                            <div class="modal fade" id="petraModal" tabindex="-1">
+
+                                <div class="modal-dialog modal-lg modal-dialog-centered">
+
+                                    <div class="modal-content rounded-4">
+
+                                        <div class="modal-header bg-primary text-white">
+
+                                            <h3 class="modal-title fw-bold">
+                                                Petra
+                                            </h3>
+
+                                            <button
+                                                class="btn-close"
+                                                data-bs-dismiss="modal">
+                                            </button>
+
+                                        </div>
+
+                                        <div class="modal-body">
+
+                                            <img src="https://cdn1.matadornetwork.com/blogs/1/2023/06/Monastery-Petra-Jordan.jpg"
+                                                class="img-fluid rounded mb-3">
+
+                                            <h5>📍 Location</h5>
+
+                                            <p>Jordan</p>
+
+                                            <h5>📅 Completed</h5>
+
+                                            <p>5th Century BC/p>
+
+                                            <h5>📖 About</h5>
+
+                                            <p>
+                                               Petra is an ancient city carved into rose-colored sandstone cliffs and was once the capital of the Nabataean Kingdom.
+                                            </p>
+
+                                            <h5>⭐ Interesting Fact</h5>
+
+                                            <p>
+                                                Petra is popularly known as the "Rose City" because of its pink sandstone rocks.
+                                            </p>
+
+                                        </div>
+
+                                        <div class="modal-footer justify-content-center">
+
+                                            <button
+                                                class="btn btn-danger px-4"
+                                                data-bs-dismiss="modal">
+
+                                                Close
+
+                                            </button>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-3 border-warning rounded-4 h-100 shadow-sm">
+                        <img src="https://thumbs.dreamstime.com/z/colosseum-rome-landscape-hd-wallpaper-background-creative-ai-design-instagram-facebook-wall-painting-art-image-backgrounds-323527212.jpg?w=992" class="card-img-top" alt="taj mahal" style="height:300px; object-fit:cover;">
+
+                        <div class="card-body">
+                            <h4 class="title fw-bold">Colosseum</h4>
+                            <h6 class="text-primary">Italy</h6>
+                             <p class="card-text text-muted">
+                               The Colosseum is Rome's famous amphitheater where gladiators once fought before thousands of spectators.
+                            </p>
+                            <button type="button" class="btn btn-primary w-100 mt-0" data-bs-toggle="modal"
+                            data-bs-target="#colosseumModal">Learn More</button>
+
+                            <div class="modal fade" id="colosseumModal" tabindex="-1">
+
+                                <div class="modal-dialog modal-lg modal-dialog-centered">
+
+                                    <div class="modal-content rounded-4">
+
+                                        <div class="modal-header bg-primary text-white">
+
+                                            <h3 class="modal-title fw-bold">
+                                                Colosseum
+                                            </h3>
+
+                                            <button
+                                                class="btn-close"
+                                                data-bs-dismiss="modal">
+                                            </button>
+
+                                        </div>
+
+                                        <div class="modal-body">
+
+                                            <img src="https://images6.alphacoders.com/458/458510.jpg"
+                                                class="img-fluid rounded mb-3">
+
+                                            <h5>📍 Location</h5>
+
+                                            <p>Rome, Italy</p>
+
+                                            <h5>📅 Completed</h5>
+
+                                            <p>AD 80</p>
+
+                                            <h5>📖 About</h5>
+
+                                            <p>
+                                               The Colosseum is the largest ancient amphitheater ever built and hosted gladiator battles and public spectacles.
+                                            </p>
+
+                                            <h5>⭐ Interesting Fact</h5>
+
+                                            <p>
+                                                It could accommodate around 50,000 spectators.
+                                            </p>
+
+                                        </div>
+
+                                        <div class="modal-footer justify-content-center">
+
+                                            <button
+                                                class="btn btn-danger px-4"
+                                                data-bs-dismiss="modal">
+
+                                                Close
+
+                                            </button>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 mt-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-3 border-warning rounded-4 h-100 shadow-sm">
+                        <img src="https://wallpapercave.com/wp/wp1885745.jpg" class="card-img-top" alt="taj mahal" style="height:300px; object-fit:cover;">
+
+                        <div class="card-body">
+                            <h4 class="title fw-bold">Chichen Itza</h4>
+                            <h6 class="text-primary">Mexico</h6>
+                             <p class="card-text text-muted">
+                                Chichen Itza is a magnificent Mayan archaeological site famous for the El Castillo pyramid.
+                             </p>
+                            <button type="button" class="btn btn-primary w-100 mt-4" data-bs-toggle="modal"
+                            data-bs-target="#chichenModal">Learn More</button>
+
+                            <div class="modal fade" id="chichenModal" tabindex="-1">
+
+                                <div class="modal-dialog modal-lg modal-dialog-centered">
+
+                                    <div class="modal-content rounded-4">
+
+                                        <div class="modal-header bg-primary text-white">
+
+                                            <h3 class="modal-title fw-bold">
+                                                Chichen Itza
+                                            </h3>
+
+                                            <button
+                                                class="btn-close"
+                                                data-bs-dismiss="modal">
+                                            </button>
+
+                                        </div>
+
+                                        <div class="modal-body">
+
+                                            <img src="https://tse3.mm.bing.net/th/id/OIP.UO3QWR3rWGYgfSuBG9VS4QHaE6?r=0&w=4288&h=2848&rs=1&pid=ImgDetMain&o=7&rm=3"
+                                                class="img-fluid rounded mb-3">
+
+                                            <h5>📍 Location</h5>
+
+                                            <p>Yucatán, Mexico</p>
+
+                                            <h5>📅 Completed</h5>
+
+                                            <p>AD 600</p>
+
+                                            <h5>📖 About</h5>
+
+                                            <p>
+                                               Chichen Itza is one of the greatest Mayan archaeological sites and is famous for the Temple of Kukulkan.
+                                            </p>
+
+                                            <h5>⭐ Interesting Fact</h5>
+
+                                            <p>
+                                               During the equinox, the pyramid creates the illusion of a serpent descen
+                                            </p>
+
+                                        </div>
+
+                                        <div class="modal-footer justify-content-center">
+
+                                            <button
+                                                class="btn btn-danger px-4"
+                                                data-bs-dismiss="modal">
+
+                                                Close
+
+                                            </button>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-3 border-warning rounded-4 h-100 shadow-sm">
+                        <img src="https://wallpapercave.com/wp/wp2301766.jpg" class="card-img-top" alt="taj mahal" style="height:300px; object-fit:cover;">
+
+                        <div class="card-body">
+                            <h4 class="title fw-bold">Machu Picchu</h4>
+                            <h6 class="text-primary">Peru</h6>
+                             <p class="card-text text-muted">
+                                Machu Picchu is an ancient Incan city located high in the Andes Mountains of Peru.
+                            </p>
+                            <button type="button" class="btn btn-primary w-100 mt-4" data-bs-toggle="modal"
+                            data-bs-target="#machuModal">Learn More</button>
+
+                            <div class="modal fade" id="machuModal" tabindex="-1">
+
+                                <div class="modal-dialog modal-lg modal-dialog-centered">
+
+                                    <div class="modal-content rounded-4">
+
+                                        <div class="modal-header bg-primary text-white">
+
+                                            <h3 class="modal-title fw-bold">
+                                                Machu Picchu
+                                            </h3>
+
+                                            <button
+                                                class="btn-close"
+                                                data-bs-dismiss="modal">
+                                            </button>
+
+                                        </div>
+
+                                        <div class="modal-body">
+
+                                            <img src="https://mcdn.wallpapersafari.com/medium/19/95/AYoNqG.jpg"
+                                                class="img-fluid rounded mb-3">
+
+                                            <h5>📍 Location</h5>
+
+                                            <p>Peru</p>
+
+                                            <h5>📅 Completed</h5>
+
+                                            <p>15th Century/p>
+
+                                            <h5>📖 About</h5>
+
+                                            <p>
+                                               Machu Picchu is an ancient Incan citadel located high in the Andes Mountains and is one of the world's most iconic archaeological sites.
+                                            </p>
+
+                                            <h5>⭐ Interesting Fact</h5>
+
+                                            <p>
+                                               It remained hidden from the outside world until 1911.
+                                            </p>
+
+                                        </div>
+
+                                        <div class="modal-footer justify-content-center">
+
+                                            <button
+                                                class="btn btn-danger px-4"
+                                                data-bs-dismiss="modal">
+
+                                                Close
+
+                                            </button>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-3 border-warning rounded-4 h-100 shadow-sm">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.qRuUnTS2zXagdnTrcqs0twHaFk?r=0&w=1783&h=1340&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="taj mahal" style="height:300px; object-fit:cover;">
+
+                        <div class="card-body">
+                            <h4 class="title fw-bold">Christ the Redeemer</h4>
+                            <h6 class="text-primary">Brazil</h6>
+                             <p class="card-text text-muted">
+                                Standing atop Mount Corcovado, Christ the Redeemer overlooks Rio de Janeiro and symbolizes peace.
+                            </p>
+                            <button type="button" class="btn btn-primary w-100 mt-0" data-bs-toggle="modal"
+                            data-bs-target="#christModal">Learn More</button>
+
+                            <div class="modal fade" id="christModal" tabindex="-1">
+
+                                <div class="modal-dialog modal-lg modal-dialog-centered">
+
+                                    <div class="modal-content rounded-4">
+
+                                        <div class="modal-header bg-primary text-white">
+
+                                            <h3 class="modal-title fw-bold">
+                                                Christ the Redeemer
+                                            </h3>
+
+                                            <button
+                                                class="btn-close"
+                                                data-bs-dismiss="modal">
+                                            </button>
+
+                                        </div>
+
+                                        <div class="modal-body">
+
+                                            <img src="https://i.pinimg.com/originals/94/b7/fc/94b7fc95162e8459a3d26c88faf1200c.jpg"
+                                                class="img-fluid rounded mb-3">
+
+                                            <h5>📍 Location</h5>
+
+                                            <p>Rio de Janeiro, Brazil</p>
+
+                                            <h5>📅 Completed</h5>
+
+                                            <p>1931</p>
+
+                                            <h5>📖 About</h5>
+
+                                            <p>
+                                                Christ the Redeemer is a magnificent Art Deco statue of Jesus Christ located on the summit of Mount Corcovado in Rio de Janeiro. It was built as a symbol of peace, faith, and welcome, overlooking the city with outstretched arms.
+                                            </p>
+
+                                            <h5>⭐ Interesting Fact</h5>
+
+                                            <p>
+                                                Standing 30 meters (98 feet) tall with arms stretching 28 meters (92 feet) wide, Christ the Redeemer is one of the New Seven Wonders of the World and attracts over two million visitors every year.
+                                            </p>
+
+                                        </div>
+
+                                        <div class="modal-footer justify-content-center">
+
+                                            <button
+                                                class="btn btn-danger px-4"
+                                                data-bs-dismiss="modal">
+
+                                                Close
+
+                                            </button>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+
+    <section id="faq" class="py-5 bg-light">
+
+    <div class="container shadow-lg border-2 border-primary rounded-3 p-5">
+
+        <div class="text-center mb-5 ">
+
+            <span class="badge bg-primary fs-6 px-3 py-2">
+                ❓ FAQ
+            </span>
+
+            <h2 class="display-5 fw-bold mt-3">
+                Frequently Asked Questions
+            </h2>
+
+            <p class="lead text-muted">
+                Find answers to some common questions about the Seven Wonders of the World.
+            </p>
+
+        </div>
+
+        <div class="accordion  border border-0 border-primary shadow" id="faqAccordion">
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq1">
+
+                        What are the Seven Wonders of the World?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq1"
+                     class="accordion-collapse collapse show"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body bg-primary text-white">
+
+                        The New Seven Wonders of the World include the Taj Mahal, Great Wall of China, Petra, Colosseum, Chichen Itza, Machu Picchu, and Christ the Redeemer.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq2">
+
+                        Which wonder is the oldest?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq2"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body bg-primary text-white">
+
+                        Petra and the Great Wall have origins dating back over 2,000 years, making them among the oldest of the New Seven Wonders.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq3">
+
+                        Can tourists visit all seven wonders?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq3"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body bg-primary text-white">
+
+                        Yes. All seven wonders are open to visitors, although opening hours, ticket requirements, and local guidelines vary by destination.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq4">
+
+                        Why are these monuments called wonders?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq4"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body bg-primary text-white">
+
+                        They are recognized for their extraordinary history, architecture, cultural importance, and global significance.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    </section>
+
+    <!-- Contact Section -->
+
+    <section id="contact" class="py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h2 class="display-5 fw-bold mt-3">
+                    Get in Touch
+                </h2>
+
+                <p class="lead text-muted">
+                    Have questions about the Seven Wonders? We'd love to hear from you.
+                </p>
+
+            </div>
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-8">
+
+                    <div class="card shadow border-3 border-primary rounded-4">
+
+                        <div class="card-body p-4">
+
+                            <form>
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-bold">
+                                        Full Name
+                                    </label>
+
+                                    <input
+                                    type="text"
+                                    class="form-control"
+                                    placeholder="Enter your name">
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-bold">
+                                        Email Address
+                                    </label>
+
+                                    <input
+                                    type="email"
+                                    class="form-control"
+                                    placeholder="Enter your email">
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-bold">
+                                        Country
+                                    </label>
+
+                                    <select class="form-select">
+
+                                        <option>Select Country</option>
+
+                                        <option>India</option>
+
+                                        <option>China</option>
+
+                                        <option>Brazil</option>
+
+                                        <option>Italy</option>
+
+                                        <option>Jordan</option>
+
+                                        <option>Mexico</option>
+
+                                        <option>Peru</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="mb-4">
+
+                                    <label class="form-label fw-bold">
+                                        Message
+                                    </label>
+
+                                    <textarea
+                                    class="form-control"
+                                    rows="5"
+                                    placeholder="Write your message..."></textarea>
+
+                                </div>
+
+                                <button
+                                class="btn btn-primary w-100 py-2">
+
+                                    Send Message
+
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center text-lg-start bg-dark text-light">
+    <!-- Section: Social media -->
+    <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+        <!-- Left -->
+        <div class="me-5 d-none d-lg-block">
+        <span>Get connected with us on social networks:</span>
+        </div>
+        <!-- Left -->
+
+        <!-- Right -->
+        <div>
+        <a href="" class="me-4 text-reset">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="" class="me-4 text-reset">
+            <i class="fab fa-twitter"></i>
+        </a>
+        <a href="" class="me-4 text-reset">
+            <i class="fab fa-google"></i>
+        </a>
+        <a href="" class="me-4 text-reset">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="" class="me-4 text-reset">
+            <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="" class="me-4 text-reset">
+            <i class="fab fa-github"></i>
+        </a>
+        </div>
+        <!-- Right -->
+    </section>
+    <!-- Section: Social media -->
+
+    <!-- Section: Links  -->
+    <section class="">
+        <div class="container text-center text-md-start mt-5">
+        <!-- Grid row -->
+        <div class="row mt-3">
+            <!-- Grid column -->
+            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!-- Content -->
+            <h6 class="text-uppercase fw-bold mb-4">
+                🌍 WonderQuest
+            </h6>
+            <p>
+                Discover the beauty, history, and culture of the Seven Wonders of the World through an interactive and informative experience.
+            </p>
+            </div>
+            <!-- Grid column -->
+
+            <!-- Grid column -->
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">
+                Quick Links
+            </h6>
+            <p>
+                <a href="#!" class="text-reset text-decoration-none">Home</a>
+            </p>
+            <p>
+                <a href="#!" class="text-reset text-decoration-none ">About</a>
+            </p>
+            <p>
+                <a href="#!" class="text-reset text-decoration-none ">Wonders</a>
+            </p>
+            <p>
+                <a href="#!" class="text-reset text-decoration-none">FAQ</a>
+            </p>
+            <p>
+                <a href="#!" class="text-reset text-decoration-none">Contact</a>
+            </p>
+            </div>
+            <!-- Grid column -->
+
+            <!-- Grid column -->
+            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">
+                Seven Wonders
+            </h6>
+            <p>
+                <a href="#!" class="text-reset text-decoration-none">Taj Mahal</a>
+            </p>
+            <p>
+                <a href="#!" class="text-reset text-decoration-none">Great Wall of China</a>
+            </p>
+            <p>
+                <a href="#!" class="text-reset text-decoration-none">Petra</a>
+            </p>
+            <p>
+                <a href="#!" class="text-reset text-decoration-none">Colosseum</a>
+            </p>
+            <p>
+                <a href="#!" class="text-reset text-decoration-none">Machu Picchu</a>
+            </p>
+            <p>
+                <a href="#!" class="text-reset text-decoration-none">Chichen Itza</a>
+            </p>
+            <p>
+                <a href="#!" class="text-reset text-decoration-none">Christ the Redeemer</a>
+            </p>
+            </div>
+            <!-- Grid column -->
+
+            <!-- Grid column -->
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+            <p><i class="fas fa-home me-3"></i> New York, NY 10012, US</p>
+            <p>
+                <i class="fas fa-envelope me-3"></i>
+                quest@example.com
+            </p>
+            <p><i class="fas fa-phone me-3"></i> + 01 234 567 88</p>
+            <p><i class="fas fa-print me-3"></i> + 01 234 567 89</p>
+            </div>
+            <!-- Grid column -->
+        </div>
+        <!-- Grid row -->
+        </div>
+    </section>
+    <!-- Section: Links  -->
+
+    <!-- Copyright -->
+    <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+        © 2021 WonderQuest:
+        <a class="text-reset fw-bold" href="https://mdbootstrap.com/">Quest.com</a>
+    </div>
+    <!-- Copyright -->
+    </footer>
+    <!-- Footer -->
+
+    
+
+
+
+    
+</body>
+</html>
